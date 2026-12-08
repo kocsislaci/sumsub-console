@@ -1,0 +1,25 @@
+{
+  "name": "sumsub-console",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Sumsub Travel Rule sandbox console — Wallet Address Book, wallet attribution, VASP directory, and Travel Rule data exchanges.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.0.0",
+    "typescript": "^5.9.0",
+    "vite": "^8.0.0"
+  }
+}
